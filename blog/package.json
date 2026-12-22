@@ -1,0 +1,9 @@
+{
+  "name": "cog-pharaoh-devlog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pharaoh-styled static devlog generator for COG Second Brain",
+  "scripts": {
+    "build": "node build.js"
+  }
+}

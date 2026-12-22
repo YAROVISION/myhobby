@@ -1,0 +1,540 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  --bg-sand: #d8be90;
+  --bg-papyrus: #f3e4bf;
+  --bg-papyrus-deep: #e7d19e;
+  --bg-stone: #dcc495;
+  --bg-stone-dark: #c5a773;
+  --ink: #2b1b0e;
+  --ink-muted: #5e4429;
+  --gold: #c99a3b;
+  --gold-bright: #eec663;
+  --gold-dark: #855913;
+  --lapis: #174a66;
+  --lapis-deep: #0f3247;
+  --faience: #237a6b;
+  --terracotta: #9e472a;
+  --border-ornate: #9b7029;
+  --shadow-stone: rgba(43, 27, 14, 0.28);
+  --code-bg: #e4cca0;
+}
+
+[data-theme="night"] {
+  --bg-sand: #0d111a;
+  --bg-papyrus: #171d2b;
+  --bg-papyrus-deep: #121723;
+  --bg-stone: #1e2638;
+  --bg-stone-dark: #141a27;
+  --ink: #efe2c4;
+  --ink-muted: #b9a784;
+  --gold: #d4a64a;
+  --gold-bright: #f5d072;
+  --gold-dark: #8a6420;
+  --lapis: #2a7ca8;
+  --lapis-deep: #184966;
+  --faience: #32a894;
+  --terracotta: #d46b48;
+  --border-ornate: #b68a36;
+  --shadow-stone: rgba(0, 0, 0, 0.65);
+  --code-bg: #0f1420;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--ink);
+  font-family: 'Lora', Georgia, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  background-color: var(--bg-sand);
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(255, 240, 200, 0.25), transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(133, 89, 19, 0.16), transparent 50%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(133, 89, 19, 0.03) 0px,
+      rgba(133, 89, 19, 0.03) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(133, 89, 19, 0.025) 0px,
+      rgba(133, 89, 19, 0.025) 1px,
+      transparent 1px,
+      transparent 6px
+    );
+  min-height: 100vh;
+}
+
+/* Egyptian temple frieze along top & bottom */
+.temple-frieze {
+  height: 18px;
+  width: 100%;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      var(--lapis) 0 18px,
+      var(--gold) 18px 22px,
+      var(--terracotta) 22px 40px,
+      var(--gold) 40px 44px,
+      var(--faience) 44px 62px,
+      var(--gold) 62px 66px
+    );
+  border-top: 2px solid var(--gold-dark);
+  border-bottom: 3px solid var(--gold-dark);
+  box-shadow: 0 3px 8px var(--shadow-stone);
+}
+
+.page-shell {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px 18px 56px;
+}
+
+/* Pharaoh top resource / navigation bar */
+.pharaoh-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  margin-bottom: 24px;
+  background: linear-gradient(180deg, var(--bg-stone) 0%, var(--bg-stone-dark) 100%);
+  border: 3px solid var(--border-ornate);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 245, 210, 0.45),
+    inset 0 -2px 0 rgba(43, 27, 14, 0.25),
+    0 6px 16px var(--shadow-stone);
+}
+
+.pharaoh-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.stone-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  font-family: 'Cinzel', 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--bg-papyrus) 0%, var(--bg-stone) 100%);
+  border: 2px solid var(--border-ornate);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 250, 230, 0.65),
+    inset 0 -2px 0 rgba(43, 27, 14, 0.22),
+    0 2px 5px var(--shadow-stone);
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.15s ease, filter 0.15s ease;
+}
+
+.stone-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--gold-bright);
+  filter: brightness(1.04);
+}
+
+.stone-btn.active {
+  background: linear-gradient(180deg, var(--lapis) 0%, var(--lapis-deep) 100%);
+  color: #f8e8be;
+  border-color: var(--gold);
+}
+
+/* Royal Cartouche Header */
+.temple-header {
+  position: relative;
+  text-align: center;
+  padding: 34px 28px 28px;
+  margin-bottom: 26px;
+  background:
+    radial-gradient(ellipse at top, rgba(238, 198, 99, 0.24), transparent 60%),
+    linear-gradient(180deg, var(--bg-papyrus) 0%, var(--bg-papyrus-deep) 100%);
+  border: 4px double var(--border-ornate);
+  box-shadow:
+    inset 0 0 38px rgba(133, 89, 19, 0.18),
+    0 10px 26px var(--shadow-stone);
+}
+
+.winged-sun {
+  width: min(340px, 85%);
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.cartouche-title {
+  display: inline-block;
+  padding: 10px 28px;
+  margin: 6px 0 12px;
+  border: 3px solid var(--gold-dark);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(201, 154, 59, 0.22), rgba(133, 89, 19, 0.14));
+  box-shadow:
+    inset 0 0 0 2px var(--gold),
+    0 4px 12px var(--shadow-stone);
+}
+
+.cartouche-title h1 {
+  margin: 0;
+  font-family: 'Cinzel', 'Cormorant Garamond', serif;
+  font-size: clamp(1.45rem, 3.2vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.temple-subtitle {
+  max-width: 720px;
+  margin: 0 auto 18px;
+  color: var(--ink-muted);
+  font-size: 1.02rem;
+}
+
+/* Resource Counters (Pharaoh HUD style) */
+.hud-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.hud-tile {
+  padding: 10px 14px;
+  background: linear-gradient(180deg, var(--bg-stone) 0%, var(--bg-stone-dark) 100%);
+  border: 2px solid var(--border-ornate);
+  box-shadow: inset 0 1px 0 rgba(255, 245, 210, 0.45), 0 3px 8px var(--shadow-stone);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hud-value {
+  font-family: 'Cinzel', serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--lapis);
+}
+
+[data-theme="night"] .hud-value {
+  color: var(--gold-bright);
+}
+
+.hud-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-family: 'Cinzel', serif;
+}
+
+/* Filter Stone Panel */
+.filter-tablet {
+  padding: 16px 20px;
+  margin-bottom: 28px;
+  background: linear-gradient(180deg, var(--bg-stone) 0%, var(--bg-papyrus-deep) 100%);
+  border: 3px solid var(--border-ornate);
+  box-shadow: inset 0 0 18px rgba(133, 89, 19, 0.14), 0 6px 16px var(--shadow-stone);
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-row + .filter-row {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border-ornate);
+}
+
+.filter-caption {
+  font-family: 'Cinzel', serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-right: 6px;
+}
+
+/* Chronological Papyrus Scrolls */
+.chronicle-stream {
+  position: relative;
+  padding-left: 34px;
+}
+
+.chronicle-stream::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  bottom: 10px;
+  width: 4px;
+  background: linear-gradient(180deg, var(--gold), var(--lapis), var(--faience), var(--gold));
+  border: 1px solid var(--gold-dark);
+}
+
+.scroll-card {
+  position: relative;
+  margin-bottom: 28px;
+  padding: 26px 28px 24px;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(201, 154, 59, 0.14), transparent 45%),
+    linear-gradient(180deg, var(--bg-papyrus) 0%, var(--bg-papyrus-deep) 100%);
+  border: 3px solid var(--border-ornate);
+  box-shadow:
+    inset 0 0 28px rgba(133, 89, 19, 0.16),
+    0 8px 20px var(--shadow-stone);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.scroll-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 0 28px rgba(133, 89, 19, 0.2),
+    0 12px 26px var(--shadow-stone);
+}
+
+/* Timeline scarab node */
+.scroll-node {
+  position: absolute;
+  left: -37px;
+  top: 24px;
+  width: 30px;
+  height: 30px;
+  background: var(--bg-papyrus);
+  border: 2px solid var(--gold-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px var(--shadow-stone);
+}
+
+.scarab-icon {
+  width: 22px;
+  height: 22px;
+}
+
+/* Decorative lotus corners */
+.lotus-corner {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  pointer-events: none;
+}
+
+.lotus-tl { top: 6px; left: 6px; }
+.lotus-tr { top: 6px; right: 6px; transform: scaleX(-1); }
+.lotus-bl { bottom: 6px; left: 6px; transform: scaleY(-1); }
+.lotus-br { bottom: 6px; right: 6px; transform: scale(-1); }
+
+.scroll-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-family: 'Cinzel', serif;
+  font-size: 0.82rem;
+}
+
+.era-badge {
+  padding: 3px 10px;
+  background: var(--lapis);
+  color: #f6e7c1;
+  border: 1px solid var(--gold);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.date-stamp {
+  color: var(--terracotta);
+  font-weight: 700;
+}
+
+.scroll-title {
+  margin: 6px 0 10px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.scroll-title a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.scroll-title a:hover {
+  border-bottom-color: var(--gold);
+}
+
+.scroll-summary {
+  margin: 0 0 14px;
+  color: var(--ink-muted);
+}
+
+.cartouche-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+
+.cartouche-tag {
+  padding: 2px 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  border: 1.5px solid var(--border-ornate);
+  border-radius: 999px;
+  background: rgba(201, 154, 59, 0.14);
+  color: var(--ink);
+}
+
+.cartouche-tag.project-tag {
+  background: rgba(35, 122, 107, 0.15);
+  border-color: var(--faience);
+}
+
+.ankh-divider {
+  width: 220px;
+  height: auto;
+  display: block;
+  margin: 18px auto;
+}
+
+/* Single Post Royal Scroll */
+.royal-scroll {
+  position: relative;
+  padding: 36px 38px;
+  background: linear-gradient(180deg, var(--bg-papyrus) 0%, var(--bg-papyrus-deep) 100%);
+  border: 4px double var(--border-ornate);
+  box-shadow:
+    inset 0 0 40px rgba(133, 89, 19, 0.18),
+    0 12px 30px var(--shadow-stone);
+}
+
+.royal-scroll h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  line-height: 1.2;
+  margin: 10px 0 14px;
+}
+
+.royal-scroll h2,
+.royal-scroll h3 {
+  font-family: 'Cinzel', 'Cormorant Garamond', serif;
+  color: var(--lapis);
+  margin-top: 28px;
+  border-bottom: 1.5px solid var(--border-ornate);
+  padding-bottom: 4px;
+}
+
+[data-theme="night"] .royal-scroll h2,
+[data-theme="night"] .royal-scroll h3 {
+  color: var(--gold-bright);
+}
+
+.royal-scroll code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.88em;
+  background: var(--code-bg);
+  padding: 2px 6px;
+  border: 1px solid var(--border-ornate);
+}
+
+.royal-scroll pre {
+  background: var(--code-bg);
+  padding: 14px 16px;
+  border: 2px solid var(--border-ornate);
+  overflow-x: auto;
+}
+
+.royal-scroll pre code {
+  border: none;
+  padding: 0;
+}
+
+.royal-scroll a {
+  color: var(--lapis);
+  font-weight: 600;
+}
+
+[data-theme="night"] .royal-scroll a {
+  color: var(--gold-bright);
+}
+
+.scroll-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+/* Projects Atlas Grid */
+.atlas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.atlas-card {
+  position: relative;
+  padding: 20px;
+  background: linear-gradient(180deg, var(--bg-papyrus) 0%, var(--bg-papyrus-deep) 100%);
+  border: 3px solid var(--border-ornate);
+  box-shadow: inset 0 0 20px rgba(133, 89, 19, 0.14), 0 6px 16px var(--shadow-stone);
+}
+
+.atlas-card h3 {
+  margin: 0 0 8px;
+  font-family: 'Cinzel', serif;
+  font-size: 1.05rem;
+}
+
+.site-footer {
+  text-align: center;
+  margin-top: 38px;
+  font-family: 'Cinzel', serif;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 680px) {
+  .chronicle-stream {
+    padding-left: 22px;
+  }
+  .scroll-node {
+    left: -27px;
+    width: 24px;
+    height: 24px;
+  }
+  .scroll-card,
+  .royal-scroll {
+    padding: 20px 18px;
+  }
+}

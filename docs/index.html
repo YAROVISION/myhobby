@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хроніка Розробника — Костя (Kostya)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="temple-frieze"></div>
+  <div class="page-shell">
+    <nav class="pharaoh-bar" aria-label="Навігація">
+      <div class="pharaoh-nav">
+        <a class="stone-btn active" href="index.html">📜 Літопис</a>
+        <a class="stone-btn " href="projects.html">🏛️ Карта проєктів</a>
+      </div>
+      <div class="pharaoh-nav">
+        <button id="themeToggle" class="stone-btn" type="button">🌙 Нічний храм</button>
+      </div>
+    </nav>
+    
+    <header class="temple-header">
+      
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+      
+<svg class="winged-sun" viewBox="0 0 360 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M180 32C150 18 110 12 40 16C62 24 95 28 135 28C96 32 62 34 20 32C58 40 104 40 148 36C120 44 88 46 56 46C96 50 138 46 164 38" stroke="url(#goldGrad)" stroke-width="2" fill="url(#wingL)" fill-opacity="0.85"/>
+  <path d="M180 32C210 18 250 12 320 16C298 24 265 28 225 28C264 32 298 34 340 32C302 40 256 40 212 36C240 44 272 46 304 46C264 50 222 46 196 38" stroke="url(#goldGrad)" stroke-width="2" fill="url(#wingR)" fill-opacity="0.85"/>
+  <circle cx="180" cy="32" r="14" fill="url(#sunGrad)" stroke="#6e4710" stroke-width="2"/>
+  <circle cx="180" cy="32" r="9" fill="#f3c75a" fill-opacity="0.6"/>
+  <path d="M167 36C163 42 162 48 167 51M193 36C197 42 198 48 193 51" stroke="#b98324" stroke-width="2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="sunGrad" x1="166" y1="18" x2="194" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7d36f"/>
+      <stop offset="1" stop-color="#b4751a"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="20" y1="12" x2="340" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5d16"/>
+      <stop offset="0.5" stop-color="#f1c75b"/>
+      <stop offset="1" stop-color="#8b5d16"/>
+    </linearGradient>
+    <linearGradient id="wingL" x1="20" y1="20" x2="164" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1d5b78"/>
+      <stop offset="0.5" stop-color="#2a8675"/>
+      <stop offset="1" stop-color="#d8a845"/>
+    </linearGradient>
+    <linearGradient id="wingR" x1="340" y1="20" x2="196" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1d5b78"/>
+      <stop offset="0.5" stop-color="#2a8675"/>
+      <stop offset="1" stop-color="#d8a845"/>
+    </linearGradient>
+  </defs>
+</svg>
+      <div class="cartouche-title">
+        <h1>Хроніка Розробника · Костя (Kostya)</h1>
+      </div>
+      <p class="temple-subtitle">Трейдер, автор підручника зі скальпінгу (Trader &amp; Scalping Textbook Author) — живий літопис росту знань у програмуванні, зібраний із реальних проєктів та комітів.</p>
+      <div class="hud-stats">
+        <div class="hud-tile"><span class="hud-value">6</span><span class="hud-label">Династій (етапів)</span></div>
+        <div class="hud-tile"><span class="hud-value">9</span><span class="hud-label">Сувоїв-постів</span></div>
+        <div class="hud-tile"><span class="hud-value">58</span><span class="hud-label">Проєктів у літописі</span></div>
+        <div class="hud-tile"><span class="hud-value">42</span><span class="hud-label">Технологій</span></div>
+      </div>
+    </header>
+
+    <section class="filter-tablet" aria-label="Фільтри та сортування">
+      <div class="filter-row">
+        <span class="filter-caption">Порядок:</span>
+        <button class="stone-btn active" id="sortAsc" type="button">⏳ Хронологія (2023 → зараз)</button>
+        <button class="stone-btn" id="sortDesc" type="button">🔥 Спочатку нові</button>
+      </div>
+      <div class="filter-row" id="stackFilters">
+        <span class="filter-caption">Стек:</span>
+        <button class="stone-btn active" data-stack="all" type="button">Усі</button>
+        <button class="stone-btn" data-stack="HTML" type="button">HTML</button><button class="stone-btn" data-stack="SCSS" type="button">SCSS</button><button class="stone-btn" data-stack="Vite" type="button">Vite</button><button class="stone-btn" data-stack="TypeScript" type="button">TypeScript</button><button class="stone-btn" data-stack="Next.js" type="button">Next.js</button><button class="stone-btn" data-stack="CSS" type="button">CSS</button><button class="stone-btn" data-stack="jQuery" type="button">jQuery</button><button class="stone-btn" data-stack="PHP" type="button">PHP</button><button class="stone-btn" data-stack="WordPress" type="button">WordPress</button><button class="stone-btn" data-stack="Gulp" type="button">Gulp</button><button class="stone-btn" data-stack="React" type="button">React</button><button class="stone-btn" data-stack="NestJS" type="button">NestJS</button><button class="stone-btn" data-stack="Prisma" type="button">Prisma</button><button class="stone-btn" data-stack="Go" type="button">Go</button>
+      </div>
+    </section>
+
+    <main class="chronicle-stream" id="chronicleStream">
+      
+      <article class="scroll-card" data-date="2024-03-05" data-stack="HTML,SCSS,Vite,TypeScript,Next.js">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія 0 · Витоки (2023)</span>
+          <span class="date-stamp">📅 2023-10-13 .. 2024-03-05</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2024-03-05-origins-2023-and-first-ts.html">Витоки літопису: перші HTML-сайти, SCSS, Vite та старт у TypeScript (2023–2024)</a></h2>
+        <p class="scroll-summary">Справжній початок шляху на GitHub (djtopolevskiy): перші навчальні проєкти на HTML/SCSS, сайти про авто, перехід на збирач Vite та перші експерименти з TypeScript і Next.js у березні 2024.</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">HTML</span><span class="cartouche-tag">SCSS</span><span class="cartouche-tag">Vite</span><span class="cartouche-tag">TypeScript</span><span class="cartouche-tag">Next.js</span>
+          <span class="cartouche-tag project-tag">#discovery</span><span class="cartouche-tag project-tag">#4motion-designer</span><span class="cartouche-tag project-tag">#car-site</span><span class="cartouche-tag project-tag">#anti-corruption</span><span class="cartouche-tag project-tag">#lamborghini</span><span class="cartouche-tag project-tag">#assistant-vite</span><span class="cartouche-tag project-tag">#recipes-next</span>
+        </div>
+        <a class="stone-btn" href="posts/2024-03-05-origins-2023-and-first-ts.html">Розгорнути сувій →</a>
+      </article>
+
+      <article class="scroll-card" data-date="2024-05-14" data-stack="HTML,CSS,jQuery,PHP,WordPress,Gulp">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія I · Старт у веброзробці</span>
+          <span class="date-stamp">📅 2024-04-23 .. 2024-07-31</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2024-05-14-first-web-and-wordpress.html">Перші сувої вебу: HTML, WordPress та автоматизація на Gulp</a></h2>
+        <p class="scroll-summary">Перші кроки у фронтенді: від підготовки шрифтів та статичних макетів до власних WordPress-тем, Gulp-збірок і багатосторінкового інтернет-магазину.</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">HTML</span><span class="cartouche-tag">CSS</span><span class="cartouche-tag">jQuery</span><span class="cartouche-tag">PHP</span><span class="cartouche-tag">WordPress</span><span class="cartouche-tag">Gulp</span>
+          <span class="cartouche-tag project-tag">#wp-sites</span><span class="cartouche-tag project-tag">#design-html</span><span class="cartouche-tag project-tag">#design-wp</span><span class="cartouche-tag project-tag">#gulp-builds</span><span class="cartouche-tag project-tag">#eshop</span>
+        </div>
+        <a class="stone-btn" href="posts/2024-05-14-first-web-and-wordpress.html">Розгорнути сувій →</a>
+      </article>
+
+      <article class="scroll-card" data-date="2025-01-28" data-stack="Next.js,React,NestJS,TypeScript,Prisma,Go,Django,Python,n8n,MDX">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія II · Фронтенд і бекенд</span>
+          <span class="date-stamp">📅 2024-05-09 .. 2025-08-21</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2025-01-28-nextjs-and-backend-era.html">Перехід до сучасного стеку: Next.js, NestJS, Go та Python</a></h2>
+        <p class="scroll-summary">Освоєння компонентного підходу в Next.js, архітектури серверних додатків на NestJS з авторизацією та БД, а також перші експерименти з Go, Django і парсингом.</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">Next.js</span><span class="cartouche-tag">React</span><span class="cartouche-tag">NestJS</span><span class="cartouche-tag">TypeScript</span><span class="cartouche-tag">Prisma</span><span class="cartouche-tag">Go</span><span class="cartouche-tag">Django</span><span class="cartouche-tag">Python</span><span class="cartouche-tag">n8n</span><span class="cartouche-tag">MDX</span>
+          <span class="cartouche-tag project-tag">#next-experiments</span><span class="cartouche-tag project-tag">#go-firstgo</span><span class="cartouche-tag project-tag">#nestjs-backend</span><span class="cartouche-tag project-tag">#django-heavyaura</span><span class="cartouche-tag project-tag">#python-parsing</span><span class="cartouche-tag project-tag">#n8n-automation</span><span class="cartouche-tag project-tag">#marrybe</span><span class="cartouche-tag project-tag">#webfirst</span><span class="cartouche-tag project-tag">#mdx-docs</span>
+        </div>
+        <a class="stone-btn" href="posts/2025-01-28-nextjs-and-backend-era.html">Розгорнути сувій →</a>
+      </article>
+
+      <article class="scroll-card" data-date="2026-06-16" data-stack="TypeScript,JavaScript,Python,LLM Gateway,GitHub">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія III · AI-інженерія</span>
+          <span class="date-stamp">📅 2026-03-01 .. 2026-06-19</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2026-06-16-github-spring-2026.html">Весна 2026 на GitHub: topolevsky.cloud, scrambler, LLM-шлюз та перші скіли</a></h2>
+        <p class="scroll-summary">Публічні репозиторії весни 2026: хмарний сайт topolevsky.cloud, scrambler, перші Python-скіли для дайджестів і Word, власний LLM-шлюз та сервіси обміну.</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">TypeScript</span><span class="cartouche-tag">JavaScript</span><span class="cartouche-tag">Python</span><span class="cartouche-tag">LLM Gateway</span><span class="cartouche-tag">GitHub</span>
+          <span class="cartouche-tag project-tag">#topolevsky-cloud</span><span class="cartouche-tag project-tag">#scrambler</span><span class="cartouche-tag project-tag">#skill-for-digest</span><span class="cartouche-tag project-tag">#skill-for-word</span><span class="cartouche-tag project-tag">#llmgateway</span><span class="cartouche-tag project-tag">#exchange</span><span class="cartouche-tag project-tag">#exchanger</span>
+        </div>
+        <a class="stone-btn" href="posts/2026-06-16-github-spring-2026.html">Розгорнути сувій →</a>
+      </article>
+
+      <article class="scroll-card" data-date="2026-07-13" data-stack="Python,Ollama,OpenAI,Flask,Supabase,Obsidian,Spec-Kit">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія III · AI-інженерія</span>
+          <span class="date-stamp">📅 2026-05-08 .. 2026-07-24</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2026-07-13-ai-agents-and-spec-kit.html">Епоха AI-агентів та Spec-Driven розробки: agenttest, Логіка і Spec-Kit</a></h2>
+        <p class="scroll-summary">Стрибок у побудову AI-пайплайнів обробки PDF, оцифрування книг у Obsidian, перехід до розробки через специфікації (Spec-Kit) та розгортання COG.</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">Python</span><span class="cartouche-tag">Ollama</span><span class="cartouche-tag">OpenAI</span><span class="cartouche-tag">Flask</span><span class="cartouche-tag">Supabase</span><span class="cartouche-tag">Obsidian</span><span class="cartouche-tag">Spec-Kit</span>
+          <span class="cartouche-tag project-tag">#agenttest</span><span class="cartouche-tag project-tag">#logika-obsidian</span><span class="cartouche-tag project-tag">#spec-kit</span>
+        </div>
+        <a class="stone-btn" href="posts/2026-07-13-ai-agents-and-spec-kit.html">Розгорнути сувій →</a>
+      </article>
+
+      <article class="scroll-card" data-date="2026-09-24" data-stack="Node.js,Express,Monaco Editor,KaTeX,Python,WebSockets,Docker,SQLite">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія IV · Продукти та Real-Time</span>
+          <span class="date-stamp">📅 2026-07-13 .. 2026-09-24</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2026-09-24-cryptobook-and-binance-monitor.html">Підручник з крипто-скальпінгу та real-time монітор Binance</a></h2>
+        <p class="scroll-summary">Два великих практичних продукти: інтерактивний веб-рідер для власного підручника зі скальпінгу (86 комітів) та асинхронний Binance Volume Surge Monitor у Docker (25 комітів).</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">Node.js</span><span class="cartouche-tag">Express</span><span class="cartouche-tag">Monaco Editor</span><span class="cartouche-tag">KaTeX</span><span class="cartouche-tag">Python</span><span class="cartouche-tag">WebSockets</span><span class="cartouche-tag">Docker</span><span class="cartouche-tag">SQLite</span>
+          <span class="cartouche-tag project-tag">#cryptobook</span><span class="cartouche-tag project-tag">#volont</span>
+        </div>
+        <a class="stone-btn" href="posts/2026-09-24-cryptobook-and-binance-monitor.html">Розгорнути сувій →</a>
+      </article>
+
+      <article class="scroll-card" data-date="2026-09-29" data-stack="JavaScript,Python,HTML,Automation">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія IV · Продукти та Real-Time</span>
+          <span class="date-stamp">📅 2026-08-23 .. 2026-09-29</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2026-09-29-autumn-tools-and-experiments.html">Вересневий марафон на GitHub: навчання, музика, блог і автоматизація</a></h2>
+        <p class="scroll-summary">Серія швидких експериментів наприкінці літа й у вересні: проєкти autosell, english, tricks, lexisblog, misic, solomon та amae.</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">JavaScript</span><span class="cartouche-tag">Python</span><span class="cartouche-tag">HTML</span><span class="cartouche-tag">Automation</span>
+          <span class="cartouche-tag project-tag">#autosell</span><span class="cartouche-tag project-tag">#english</span><span class="cartouche-tag project-tag">#tricks</span><span class="cartouche-tag project-tag">#lexisblog</span><span class="cartouche-tag project-tag">#misic</span><span class="cartouche-tag project-tag">#solomon</span><span class="cartouche-tag project-tag">#amae</span>
+        </div>
+        <a class="stone-btn" href="posts/2026-09-29-autumn-tools-and-experiments.html">Розгорнути сувій →</a>
+      </article>
+
+      <article class="scroll-card" data-date="2026-12-04" data-stack="JavaScript,HTML,CSS,GitHub Pages,Python,LLM Fallback">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія IV · Продукти та Real-Time</span>
+          <span class="date-stamp">📅 2026-08-06 .. 2026-12-21</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2026-12-04-wiki-and-codification.html">Систематизація знань і права: Wiki звітності та Класифікатор ВРУ</a></h2>
+        <p class="scroll-summary">Розробка інтерактивного веб-довідника звітності (60 комітів) та системи ШІ-пошуку для Єдиного класифікатора правових актів України (24 коміти).</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">JavaScript</span><span class="cartouche-tag">HTML</span><span class="cartouche-tag">CSS</span><span class="cartouche-tag">GitHub Pages</span><span class="cartouche-tag">Python</span><span class="cartouche-tag">LLM Fallback</span>
+          <span class="cartouche-tag project-tag">#wiki-reporting</span><span class="cartouche-tag project-tag">#codification</span>
+        </div>
+        <a class="stone-btn" href="posts/2026-12-04-wiki-and-codification.html">Розгорнути сувій →</a>
+      </article>
+
+      <article class="scroll-card" data-date="2026-12-22" data-stack="Next.js,React,TypeScript,Python,Zod,Remotion,Electron,Hono,Spec-Driven">
+        <div class="scroll-node">
+<svg class="scarab-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <ellipse cx="24" cy="26" rx="10" ry="13" fill="#237a6b" stroke="#c99a3b" stroke-width="2"/>
+  <path d="M24 13V39M15 22H33" stroke="#f0c75e" stroke-width="1.5"/>
+  <circle cx="24" cy="12" r="4.5" fill="#174a66" stroke="#c99a3b" stroke-width="1.8"/>
+  <path d="M14 19L7 13M14 26L6 26M15 33L8 39M34 19L41 13M34 26L42 26M33 33L40 39" stroke="#8b5d16" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+        
+    
+<svg class="lotus-corner lotus-tl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-tr" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-bl" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+    
+<svg class="lotus-corner lotus-br" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M4 32V6C4 4.9 4.9 4 6 4H32" stroke="#b4832c" stroke-width="2"/>
+  <path d="M8 24C8 15 15 8 24 8C18 12 16 17 16 24H8Z" fill="#237a6b" fill-opacity="0.28" stroke="#b4832c" stroke-width="1.2"/>
+  <circle cx="10" cy="10" r="2.2" fill="#c99a3b"/>
+</svg>
+  
+        <div class="scroll-meta">
+          <span class="era-badge">Династія V · Агентна мультимедіа-майстерня</span>
+          <span class="date-stamp">📅 2026-12-07 .. 2026-12-22</span>
+        </div>
+        <h2 class="scroll-title"><a href="posts/2026-12-22-december-sprint-and-gitman.html">Хвиля грудня 2026: Zviyazok, Yarovision 2026, GitMan та AI-медіа</a></h2>
+        <p class="scroll-summary">Швидка продакшн-розробка сайтів за специфікаціями, створення власної студії вивчення open-source репозиторіїв GitMan та дослідження AI-генерації відео й голосу.</p>
+        <div class="cartouche-tags">
+          <span class="cartouche-tag">Next.js</span><span class="cartouche-tag">React</span><span class="cartouche-tag">TypeScript</span><span class="cartouche-tag">Python</span><span class="cartouche-tag">Zod</span><span class="cartouche-tag">Remotion</span><span class="cartouche-tag">Electron</span><span class="cartouche-tag">Hono</span><span class="cartouche-tag">Spec-Driven</span>
+          <span class="cartouche-tag project-tag">#zviyazok</span><span class="cartouche-tag project-tag">#yarovision2026</span><span class="cartouche-tag project-tag">#gitman</span><span class="cartouche-tag project-tag">#openmontage</span><span class="cartouche-tag project-tag">#voicestudio</span><span class="cartouche-tag project-tag">#ecc-universal</span><span class="cartouche-tag project-tag">#openmotion</span><span class="cartouche-tag project-tag">#tobuy</span><span class="cartouche-tag project-tag">#vaudio</span><span class="cartouche-tag project-tag">#harnessvideo</span><span class="cartouche-tag project-tag">#yarovisionvoice</span><span class="cartouche-tag project-tag">#yarovisionart</span><span class="cartouche-tag project-tag">#gitmanual</span><span class="cartouche-tag project-tag">#gitmansite</span><span class="cartouche-tag project-tag">#openreel</span><span class="cartouche-tag project-tag">#eccskills</span>
+        </div>
+        <a class="stone-btn" href="posts/2026-12-22-december-sprint-and-gitman.html">Розгорнути сувій →</a>
+      </article>
+    </main>
+  
+    <footer class="site-footer">
+      
+<svg class="ankh-divider" viewBox="0 0 240 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <line x1="0" y1="14" x2="98" y2="14" stroke="#b4832c" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="142" y1="14" x2="240" y2="14" stroke="#b4832c" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="120" cy="8" r="5" stroke="#b4832c" stroke-width="2"/>
+  <path d="M120 13V25M112 17H128" stroke="#b4832c" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="104,14 108,10 112,14 108,18" fill="#237a6b" stroke="#b4832c" stroke-width="1"/>
+  <polygon points="128,14 132,10 136,14 132,18" fill="#237a6b" stroke="#b4832c" stroke-width="1"/>
+</svg>
+      <p>Зібрано автоматично з особистої бази знань COG · Стиль натхненний Pharaoh</p>
+    </footer>
+  </div>
+  <div class="temple-frieze"></div>
+  <script>
+    (function() {
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggle');
+      const saved = localStorage.getItem('cog-pharaoh-theme');
+      if (saved === 'night') root.setAttribute('data-theme', 'night');
+      function syncLabel() {
+        btn.textContent = root.getAttribute('data-theme') === 'night' ? '☀️ Денний папірус' : '🌙 Нічний храм';
+      }
+      syncLabel();
+      btn.addEventListener('click', function() {
+        if (root.getAttribute('data-theme') === 'night') {
+          root.removeAttribute('data-theme');
+          localStorage.setItem('cog-pharaoh-theme', 'day');
+        } else {
+          root.setAttribute('data-theme', 'night');
+          localStorage.setItem('cog-pharaoh-theme', 'night');
+        }
+        syncLabel();
+      });
+    })();
+  </script>
+  
+  <script>
+    (function() {
+      const stream = document.getElementById('chronicleStream');
+      const cards = Array.from(stream.querySelectorAll('.scroll-card'));
+      const sortAsc = document.getElementById('sortAsc');
+      const sortDesc = document.getElementById('sortDesc');
+      const filterBtns = Array.from(document.querySelectorAll('#stackFilters .stone-btn'));
+
+      function reorder(dir) {
+        const sorted = cards.slice().sort((a, b) => {
+          return dir === 'asc'
+            ? a.dataset.date.localeCompare(b.dataset.date)
+            : b.dataset.date.localeCompare(a.dataset.date);
+        });
+        sorted.forEach((c) => stream.appendChild(c));
+        sortAsc.classList.toggle('active', dir === 'asc');
+        sortDesc.classList.toggle('active', dir === 'desc');
+      }
+
+      sortAsc.addEventListener('click', () => reorder('asc'));
+      sortDesc.addEventListener('click', () => reorder('desc'));
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const target = btn.dataset.stack;
+          cards.forEach((c) => {
+            const list = (c.dataset.stack || '').split(',');
+            c.style.display = target === 'all' || list.includes(target) ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

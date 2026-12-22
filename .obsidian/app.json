@@ -1,0 +1,7 @@
+{
+  "useMarkdownLinks": true,
+  "showFrontmatter": true,
+  "attachmentFolder": "06-templates",
+  "newFileFolderPath": "00-inbox",
+  "readableLineLength": true
+}

@@ -22,6 +22,55 @@ graph LR
 
 > **New to COG?** Watch the [2-minute walkthrough](https://youtube.com/PLACEHOLDER) to see it in action.
 
+## Принцип дії програми (How it Works)
+
+COG працює на перетині вашого локального сховища нотаток (Obsidian), системи версіонування (Git) та агентного штучного інтелекту (AI Agents). Основний принцип дії побудований на таких компонентах:
+
+1. **Інтерфейс природної мови:**
+   Ви взаємодієте зі своїм "другим мозком" через звичайні текстові команди (наприклад, "зроби daily brief", "спробуй braindump", "проаналізуй тиждень").
+
+2. **Модульні навички (Skills):**
+   Кожна функція COG описана у вигляді спеціальних інструкцій (файл `SKILL.md` у відповідній папці навичок, наприклад, у [.claude/skills/](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/)). AI-агент зчитує ці правила перед виконанням кожної команди, що гарантує детермінований і передбачуваний результат.
+
+3. **Архітектура робочих агентів (Lead-Worker Architecture):**
+   Для економії токенів і прискорення роботи COG використовує розподіл праці:
+   * **Lead-агент (основна модель):** Відповідає за логіку, планування та фінальний синтез інформації.
+   * **Worker-агенти (допоміжні моделі):** Виконують локальні рутинні операції (збір даних з GitHub/Slack, пошук в інтернеті, запис у файли) та повертають лише короткий результат роботи.
+
+4. **Локальні Markdown-файли як єдине джерело правди:**
+   Усі ваші нотатки, профілі, інтереси та звіти зберігаються у звичайних текстових файлах `.md` у структурованих папках (від [00-inbox](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/00-inbox) до [05-knowledge](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/05-knowledge)). Немає жодних прихованих баз даних — ви повністю володієте своєю інформацією.
+
+5. **Цикл еволюції знань (Evolution Cycle):**
+   * **Щодня:** Збір сирих думок ([braindump](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/braindump/SKILL.md)) та генерація свіжих новин ([daily-brief](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/daily-brief/SKILL.md)).
+   * **Щотижня:** Аналіз закономірностей за тиждень ([weekly-checkin](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/weekly-checkin/SKILL.md)) та виявлення прихованих зв'язків.
+   * **Щомісяця:** Консолідація накопичених нотаток у структуровані знання ([knowledge-consolidation](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/knowledge-consolidation/SKILL.md)).
+
+## Команди керування (Control Commands)
+
+Ви можете керувати COG через агента за допомогою таких основних команд (через слеш `/` або текстом у довільній формі):
+
+| Команда / Файл навички | Категорія | Опис | Головні тригери |
+| :--- | :--- | :--- | :--- |
+| **`/onboarding`** ([onboarding](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/onboarding/SKILL.md)) | Налаштування | Персоналізація COG, створення профілю та інтересів | `onboarding`, `setup COG` |
+| **`/braindump`** ([braindump](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/braindump/SKILL.md)) | Особисті знання | Швидкий запис думок, ідей чи заміток з авто-класифікацією | `braindump`, `capture thoughts` |
+| **`/daily-brief`** ([daily-brief](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/daily-brief/SKILL.md)) | Особисті знання | Щоденний бриф перевірених новин на основі твоїх інтересів | `daily brief`, `news` |
+| **`/url-dump`** ([url-dump](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/url-dump/SKILL.md)) | Особисті знання | Збереження посилань з авто-екстракцією інсайтів | `save this URL`, `url-dump` |
+| **`/weekly-checkin`** ([weekly-checkin](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/weekly-checkin/SKILL.md)) | Особисті знання | Аналіз закономірностей та рефлексія за тиждень | `weekly review`, `weekly-checkin` |
+| **`/knowledge-consolidation`** ([knowledge-consolidation](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/knowledge-consolidation/SKILL.md)) | Особисті знання | Об'єднання заміток у структуровані знання | `consolidate my knowledge` |
+| **`/update-cog`** ([update-cog](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/update-cog/SKILL.md)) | Система | Оновлення ядра COG без зачіпання особистих файлів | `update COG`, `/update-cog` |
+| **`/memory-hygiene`** ([memory-hygiene](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/memory-hygiene/SKILL.md)) | Система | Перевірка фактів та очищення довгострокової пам'яті | `audit my memories` |
+| **`/team-brief`** ([team-brief](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/team-brief/SKILL.md)) | Командні | Звіт команди (GitHub + Linear + Slack + PostHog) | `team brief`, `What did we ship?` |
+| **`/meeting-transcript`** ([meeting-transcript](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/meeting-transcript/SKILL.md)) | Командні | Конспектування та виділення рішень із зустрічей | `process this meeting` |
+| **`/comprehensive-analysis`** ([comprehensive-analysis](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/comprehensive-analysis/SKILL.md)) | Командні | Глибокий стратегічний аналіз розробки за тиждень | `weekly analysis`, `board prep` |
+| **`/create-user-story`** ([create-user-story](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/create-user-story/SKILL.md)) | Робота з PM | Створення користувацької історії з перевіркою дублікатів | `create user story` |
+| **`/generate-prd`** ([generate-prd](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/generate-prd/SKILL.md)) | Робота з PM | Автоматична генерація PRD-документації | `generate prd` |
+| **`/generate-release-notes`** ([generate-release-notes](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/generate-release-notes/SKILL.md)) | Робота з PM | Створення реліз-нотаток на базі закритих задач | `generate release notes` |
+| **`/export-open-issues`** ([export-open-issues](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/export-open-issues/SKILL.md)) | Робота з PM | Вивантаження та аудит відкритих тасок у базу знань | `export open issues` |
+| **`/publish-to-confluence`** ([publish-to-confluence](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/publish-to-confluence/SKILL.md)) | Робота з PM | Публікація файлів бази знань у Confluence | `publish to confluence` |
+| **`/update-knowledge-base`** ([update-knowledge-base](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/update-knowledge-base/SKILL.md)) | Робота з PM | Оновлення внутрішньої бази знань після релізів | `update knowledge base` |
+| **`/auto-research`** ([auto-research](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/auto-research/SKILL.md)) | Дослідження | Глибокий пошук відповідей на складні питання в мережі | `research ...` |
+| **`/content-factory`** ([content-factory](file:///c:/Users/Konstantin/Desktop/cog/COG-second-brain/.claude/skills/content-factory/SKILL.md)) | Контент | Автономний контент-пайплайн (пошук анонсів, публікація) | `run content factory` |
+
 ## Quick Start
 
 **1. Clone & enter the repo:**

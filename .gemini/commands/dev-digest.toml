@@ -1,0 +1,2 @@
+description = "Scan Desktop projects and update chronological devlog + Pharaoh-styled blog"
+prompt = "Read .claude/skills/dev-digest/SKILL.md and execute the /dev-digest workflow."

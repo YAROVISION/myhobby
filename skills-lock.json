@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "auto-research": {
+      "source": "huytieu/COG-second-brain",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/auto-research/SKILL.md",
+      "computedHash": "a7485324a3ef1a4854754d175537c6088ebd8edd3da743559475ea73299e7dac"
+    }
+  }
+}
