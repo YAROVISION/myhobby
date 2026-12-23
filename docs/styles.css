@@ -507,9 +507,62 @@ body {
 }
 
 .atlas-card h3 {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-family: 'Forum', 'Philosopher', serif;
-  font-size: 1.05rem;
+  font-size: 1.15rem;
+  color: var(--ink);
+  border-bottom: 1px dashed var(--border-ornate);
+  padding-bottom: 6px;
+}
+
+.atlas-card ul {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.atlas-card li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 6px;
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+
+.atlas-card li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold-dark);
+  font-size: 0.78rem;
+}
+
+[data-theme="night"] .atlas-card li::before {
+  color: var(--gold);
+}
+
+.atlas-card a {
+  color: var(--lapis);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1.5px dashed var(--border-ornate);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.atlas-card a:hover {
+  color: var(--terracotta);
+  border-bottom: 1.5px solid var(--gold-dark);
+}
+
+[data-theme="night"] .atlas-card a {
+  color: var(--gold-bright);
+  border-bottom-color: rgba(212, 166, 74, 0.5);
+}
+
+[data-theme="night"] .atlas-card a:hover {
+  color: #fff2cc;
+  border-bottom-color: var(--gold-bright);
 }
 
 .site-footer {
