@@ -129,14 +129,18 @@ function markdownToHtml(md) {
 
 function loadProfile() {
   if (!fs.existsSync(PROFILE_PATH)) {
-    return { name: 'Костя', role: 'Розробник та автор літопису' };
+    return {
+      name: 'Костя',
+      bio: 'Моїм хобі є захоплення програмуванням, яке почалося з простої верстки сайтів і переросло у дослідження штучного інтелекту.'
+    };
   }
   const raw = fs.readFileSync(PROFILE_PATH, 'utf8');
   const nameMatch = raw.match(/\*\*Name\*\*:\s*(.+)/);
+  const bioMatch = raw.match(/\*\*Bio\*\*:\s*(.+)/);
   const roleMatch = raw.match(/\*\*Role\*\*:\s*(.+)/);
   return {
     name: nameMatch ? nameMatch[1].trim() : 'Костя',
-    role: roleMatch ? roleMatch[1].trim() : 'Розробник'
+    bio: bioMatch ? bioMatch[1].trim() : (roleMatch ? roleMatch[1].trim() : 'Розробник')
   };
 }
 
@@ -258,7 +262,7 @@ function buildIndex(posts, profile, stateProjectsCount) {
       <div class="cartouche-title">
         <h1>Хроніка Розробника · ${escapeHtml(profile.name)}</h1>
       </div>
-      <p class="temple-subtitle">${escapeHtml(profile.role)} — живий літопис росту знань у програмуванні, зібраний із реальних проєктів та комітів.</p>
+      <p class="temple-subtitle">${escapeHtml(profile.bio)}</p>
       <div class="hud-stats">
         <div class="hud-tile"><span class="hud-value">${allEras.length}</span><span class="hud-label">Династій (етапів)</span></div>
         <div class="hud-tile"><span class="hud-value">${posts.length}</span><span class="hud-label">Сувоїв-постів</span></div>
