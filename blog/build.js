@@ -177,6 +177,7 @@ function layoutShell({ title, prefix, activeNav, bodyHtml, extraScript = '' }) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(title)}</title>
+  <link rel="icon" type="image/svg+xml" href="${prefix}favicon.svg">
   <link rel="stylesheet" href="${prefix}styles.css">
 </head>
 <body>
@@ -423,6 +424,9 @@ function main() {
     : { projects: {} };
 
   fs.copyFileSync(path.join(__dirname, 'styles.css'), path.join(OUT_DIR, 'styles.css'));
+  if (fs.existsSync(path.join(__dirname, 'favicon.svg'))) {
+    fs.copyFileSync(path.join(__dirname, 'favicon.svg'), path.join(OUT_DIR, 'favicon.svg'));
+  }
   if (fs.existsSync(path.join(__dirname, 'bg-temple.jpg'))) {
     fs.copyFileSync(path.join(__dirname, 'bg-temple.jpg'), path.join(OUT_DIR, 'bg-temple.jpg'));
   }

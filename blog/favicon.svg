@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#174a66"/>
+      <stop offset="100%" stop-color="#0b2333"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5d072"/>
+      <stop offset="50%" stop-color="#c99a3b"/>
+      <stop offset="100%" stop-color="#855913"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" stroke="url(#gold)" stroke-width="4"/>
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="none" stroke="#c99a3b" stroke-width="1.2" stroke-opacity="0.6"/>
+  <!-- Solar Disc -->
+  <circle cx="32" cy="17" r="5.5" fill="#f5d072" stroke="#855913" stroke-width="1.5"/>
+  <!-- Scarab Body -->
+  <ellipse cx="32" cy="37" rx="10.5" ry="13.5" fill="#237a6b" stroke="url(#gold)" stroke-width="2.4"/>
+  <path d="M32 23.5V50.5M22 33H42" stroke="#f5d072" stroke-width="1.6"/>
+  <circle cx="32" cy="24" r="4.5" fill="#174a66" stroke="url(#gold)" stroke-width="2"/>
+  <!-- Legs -->
+  <path d="M21.5 29L13 22M21.5 37L12 37M22.5 45L14 52M42.5 29L51 22M42.5 37L52 37M41.5 45L50 52" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
