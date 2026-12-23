@@ -1,7 +1,7 @@
 {
   "scanRoot": "C:\\Users\\Konstantin\\Desktop",
   "githubUsers": ["djtopolevskiy", "YAROVISION", "djtopolevsky-dotcom"],
-  "lastRun": "2026-12-22",
+  "lastRun": "2026-12-23",
   "exclude": [
     "cog",
     "fonts",
@@ -59,6 +59,8 @@
     "YAROVISION/harnessvideo": { "slug": "harnessvideo", "title": "harnessvideo (GitHub)", "lastScannedDate": "2026-12-17", "lastCommitHash": null },
     "YAROVISION/yarovisionvoice": { "slug": "yarovisionvoice", "title": "yarovisionvoice (GitHub)", "lastScannedDate": "2026-12-22", "lastCommitHash": null },
     "YAROVISION/yarovisionart": { "slug": "yarovisionart", "title": "yarovisionart (GitHub)", "lastScannedDate": "2026-12-21", "lastCommitHash": null },
+    "YAROVISION/paperclip": { "slug": "paperclip", "title": "Paperclip (AI Agents Manager, GitHub)", "lastScannedDate": "2026-12-22", "lastCommitHash": null },
+    "YAROVISION/myhobby": { "slug": "myhobby", "title": "COG Pharaoh Devlog (myhobby, GitHub)", "lastScannedDate": "2026-12-22", "lastCommitHash": null },
     "djtopolevsky-dotcom/n8n": { "slug": "n8n-automation", "title": "n8n Automation (GitHub)", "lastScannedDate": "2025-08-21", "lastCommitHash": null },
     "djtopolevsky-dotcom/gitmanual": { "slug": "gitmanual", "title": "gitmanual (GitHub)", "lastScannedDate": "2026-12-14", "lastCommitHash": null },
     "djtopolevsky-dotcom/gitmansite": { "slug": "gitmansite", "title": "gitmansite (GitHub)", "lastScannedDate": "2026-12-21", "lastCommitHash": null },

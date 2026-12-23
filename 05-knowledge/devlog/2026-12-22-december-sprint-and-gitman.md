@@ -2,7 +2,7 @@
 title: "Хвиля грудня 2026: Zviyazok, Yarovision 2026, GitMan та AI-медіа"
 date: 2026-12-22
 period: "2026-12-07 .. 2026-12-22"
-projects: [zviyazok, yarovision2026, gitman, openmontage, voicestudio, ecc-universal, openmotion, tobuy, vaudio, harnessvideo, yarovisionvoice, yarovisionart, gitmanual, gitmansite, openreel, eccskills]
+projects: [zviyazok, yarovision2026, gitman, openmontage, voicestudio, ecc-universal, openmotion, tobuy, vaudio, harnessvideo, yarovisionvoice, yarovisionart, gitmanual, gitmansite, openreel, eccskills, paperclip, myhobby]
 stack: [Next.js, React, TypeScript, Python, Zod, Remotion, Electron, Hono, Spec-Driven]
 era: "Династія V · Агентна мультимедіа-майстерня"
 summary: "Швидка продакшн-розробка сайтів за специфікаціями, створення власної студії вивчення open-source репозиторіїв GitMan та дослідження AI-генерації відео й голосу."
@@ -22,5 +22,7 @@ summary: "Швидка продакшн-розробка сайтів за сп�
 - **`vaudio`** *(13–17 грудня, TypeScript)* та **`yarovisionvoice`** *(14–22 грудня, Python)* — експерименти зі звуком і синтезом/обробкою голосу.
 - **`harnessvideo`** *(14–17 грудня)* та **`yarovisionart`** *(18–21 грудня, Python)* — пайплайни генерації відео та візуального арту.
 - Паралельно локально розгорнуто та досліджено передові open-source платформи: **OpenMontage**, **VoiceStudio**, **ECC Universal** та **OpenMotion**.
+- **`paperclip`** *(22 грудня, TypeScript)* — платформа/застосунок для керування робочими AI-агентами (`paperclipai/paperclip`), додана на `YAROVISION`.
+- **`myhobby`** *(22 грудня)* — цей самий персональний літопис та статичний блог у стилі *Pharaoh*.
 
 Наступний крок — перетворити сам **COG** на персональний центр хронології з цим літописним блогом.
