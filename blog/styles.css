@@ -521,6 +521,19 @@ body {
 }
 
 @media (max-width: 680px) {
+  body {
+    background-image:
+      linear-gradient(180deg, rgba(216, 190, 144, 0.18) 0%, rgba(43, 27, 14, 0.16) 100%),
+      url("textura.jpg");
+    background-attachment: scroll;
+    background-repeat: repeat;
+    background-size: 360px 360px;
+  }
+  [data-theme="night"] body {
+    background-image:
+      linear-gradient(180deg, rgba(13, 17, 26, 0.72) 0%, rgba(13, 17, 26, 0.82) 100%),
+      url("textura.jpg");
+  }
   .chronicle-stream {
     padding-left: 22px;
   }
