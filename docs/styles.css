@@ -57,23 +57,45 @@ body {
   line-height: 1.72;
   background-color: var(--bg-sand);
   background-image:
-    radial-gradient(circle at 20% 15%, rgba(255, 240, 200, 0.25), transparent 45%),
-    radial-gradient(circle at 80% 85%, rgba(133, 89, 19, 0.16), transparent 50%),
+    radial-gradient(circle at 50% 25%, rgba(255, 240, 195, 0.28), transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cg fill='none' stroke='%23855913' stroke-opacity='0.22'%3E%3C!-- Ancient Map Grid --%3E%3Cpath d='M0 150H900M0 300H900M0 450H900M150 0V600M300 0V600M450 0V600M600 0V600M750 0V600' stroke-width='0.7' stroke-dasharray='6 6'/%3E%3C!-- Winding Nile River --%3E%3Cpath d='M420 0C445 75 360 130 390 210C425 295 520 330 485 420C455 495 390 540 415 600' stroke='%23174a66' stroke-width='26' stroke-opacity='0.14' stroke-linecap='round'/%3E%3Cpath d='M420 0C445 75 360 130 390 210C425 295 520 330 485 420C455 495 390 540 415 600' stroke='%23174a66' stroke-width='2' stroke-opacity='0.28' stroke-dasharray='12 8'/%3E%3C!-- Great Pyramids Silhouette --%3E%3Cpolygon points='90,260 185,130 280,260' fill='%23b4832c' fill-opacity='0.09' stroke-width='1.6'/%3E%3Cline x1='185' y1='130' x2='210' y2='260' stroke-width='1'/%3E%3Cpolygon points='230,260 305,165 380,260' fill='%23b4832c' fill-opacity='0.07' stroke-width='1.4'/%3E%3Cline x1='305' y1='165' x2='325' y2='260' stroke-width='0.9'/%3E%3C!-- Temple & Obelisks --%3E%3Cpath d='M610 210H780V265H610Z' fill='%239e472a' fill-opacity='0.07' stroke-width='1.5'/%3E%3Cpath d='M625 210V170H642V210M655 210V170H672V210M718 210V170H735V210M748 210V170H765V210' stroke-width='1.4'/%3E%3Cpolygon points='575,265 582,145 590,132 598,145 605,265' fill='%23c99a3b' fill-opacity='0.11' stroke-width='1.4'/%3E%3Cpolygon points='785,265 792,145 800,132 808,145 815,265' fill='%23c99a3b' fill-opacity='0.11' stroke-width='1.4'/%3E%3C!-- Compass / Solar Seal --%3E%3Ccircle cx='140' cy='460' r='52' stroke-width='1.5'/%3E%3Ccircle cx='140' cy='460' r='38' stroke-width='1' stroke-dasharray='4 4'/%3E%3Cpolygon points='140,398 148,452 202,460 148,468 140,522 132,468 78,460 132,452' fill='%23c99a3b' fill-opacity='0.12' stroke-width='1.2'/%3E%3C!-- Desert Dunes & Sandstone Blocks --%3E%3Cpath d='M0 510Q180 465 360 515T720 505T900 520' stroke-width='1.4'/%3E%3Cpath d='M560 440Q690 400 840 445' stroke-width='1.2'/%3E%3C/g%3E%3C/svg%3E"),
     repeating-linear-gradient(
       0deg,
-      rgba(133, 89, 19, 0.03) 0px,
-      rgba(133, 89, 19, 0.03) 1px,
+      rgba(133, 89, 19, 0.045) 0px,
+      rgba(133, 89, 19, 0.045) 1px,
       transparent 1px,
-      transparent 4px
+      transparent 36px
     ),
     repeating-linear-gradient(
       90deg,
-      rgba(133, 89, 19, 0.025) 0px,
-      rgba(133, 89, 19, 0.025) 1px,
+      rgba(133, 89, 19, 0.04) 0px,
+      rgba(133, 89, 19, 0.04) 1px,
       transparent 1px,
-      transparent 6px
+      transparent 72px
     );
+  background-attachment: fixed, fixed, scroll, scroll;
+  background-size: cover, 900px 600px, auto, auto;
   min-height: 100vh;
+}
+
+[data-theme="night"] body {
+  background-image:
+    radial-gradient(circle at 50% 15%, rgba(212, 166, 74, 0.12), transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cg fill='none' stroke='%23d4a64a' stroke-opacity='0.18'%3E%3Cpath d='M0 150H900M0 300H900M0 450H900M150 0V600M300 0V600M450 0V600M600 0V600M750 0V600' stroke-width='0.6' stroke-dasharray='6 6'/%3E%3Cpath d='M420 0C445 75 360 130 390 210C425 295 520 330 485 420C455 495 390 540 415 600' stroke='%232a7ca8' stroke-width='26' stroke-opacity='0.16' stroke-linecap='round'/%3E%3Cpolygon points='90,260 185,130 280,260' fill='%23d4a64a' fill-opacity='0.06' stroke-width='1.5'/%3E%3Cpolygon points='230,260 305,165 380,260' fill='%23d4a64a' fill-opacity='0.05' stroke-width='1.3'/%3E%3Cpath d='M610 210H780V265H610Z' fill='%2332a894' fill-opacity='0.06' stroke-width='1.4'/%3E%3Cpolygon points='575,265 582,145 590,132 598,145 605,265' fill='%23d4a64a' fill-opacity='0.08' stroke-width='1.3'/%3E%3Cpolygon points='785,265 792,145 800,132 808,145 815,265' fill='%23d4a64a' fill-opacity='0.08' stroke-width='1.3'/%3E%3Ccircle cx='140' cy='460' r='52' stroke-width='1.4'/%3E%3Cpolygon points='140,398 148,452 202,460 148,468 140,522 132,468 78,460 132,452' fill='%23d4a64a' fill-opacity='0.1' stroke-width='1.1'/%3E%3Ccircle cx='80' cy='70' r='1.8' fill='%23f5d072'/%3E%3Ccircle cx='240' cy='55' r='1.4' fill='%23f5d072'/%3E%3Ccircle cx='520' cy='80' r='1.8' fill='%23f5d072'/%3E%3Ccircle cx='710' cy='60' r='1.5' fill='%23f5d072'/%3E%3Ccircle cx='830' cy='110' r='1.4' fill='%23f5d072'/%3E%3C/g%3E%3C/svg%3E"),
+    repeating-linear-gradient(
+      0deg,
+      rgba(212, 166, 74, 0.04) 0px,
+      rgba(212, 166, 74, 0.04) 1px,
+      transparent 1px,
+      transparent 36px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(212, 166, 74, 0.035) 0px,
+      rgba(212, 166, 74, 0.035) 1px,
+      transparent 1px,
+      transparent 72px
+    );
 }
 
 /* Egyptian temple frieze along top & bottom */
