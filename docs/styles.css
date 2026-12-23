@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Forum&family=JetBrains+Mono:wght@400;500&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Spectral:ital,wght@0,400;0,600;1,400&family=Yeseva+One&display=swap');
 
 :root {
   --bg-sand: #d8be90;
@@ -52,7 +52,7 @@ body {
   margin: 0;
   padding: 0;
   color: var(--ink);
-  font-family: 'Philosopher', Georgia, serif;
+  font-family: 'Spectral', Georgia, serif;
   font-size: 17px;
   line-height: 1.72;
   background-color: var(--bg-sand);
@@ -126,7 +126,7 @@ body {
   align-items: center;
   gap: 7px;
   padding: 7px 14px;
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-weight: 700;
   font-size: 0.85rem;
   letter-spacing: 0.04em;
@@ -191,7 +191,7 @@ body {
 
 .cartouche-title h1 {
   margin: 0;
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-size: clamp(1.45rem, 3.2vw, 2.2rem);
   font-weight: 800;
   letter-spacing: 0.06em;
@@ -225,7 +225,7 @@ body {
 }
 
 .hud-value {
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-size: 1.45rem;
   font-weight: 800;
   color: var(--lapis);
@@ -240,7 +240,7 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink-muted);
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
 }
 
 /* Filter Stone Panel */
@@ -266,7 +266,7 @@ body {
 }
 
 .filter-caption {
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-size: 0.82rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -352,7 +352,7 @@ body {
   align-items: center;
   gap: 10px;
   margin-bottom: 8px;
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-size: 0.82rem;
 }
 
@@ -372,7 +372,7 @@ body {
 
 .scroll-title {
   margin: 6px 0 10px;
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-size: 1.72rem;
   font-weight: 700;
   line-height: 1.25;
@@ -434,7 +434,7 @@ body {
 }
 
 .royal-scroll h1 {
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-size: clamp(1.8rem, 3.5vw, 2.5rem);
   line-height: 1.2;
   margin: 10px 0 14px;
@@ -442,7 +442,7 @@ body {
 
 .royal-scroll h2,
 .royal-scroll h3 {
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   color: var(--lapis);
   margin-top: 28px;
   border-bottom: 1.5px solid var(--border-ornate);
@@ -508,14 +508,14 @@ body {
 
 .atlas-card h3 {
   margin: 0 0 8px;
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-size: 1.05rem;
 }
 
 .site-footer {
   text-align: center;
   margin-top: 38px;
-  font-family: 'Forum', 'Philosopher', serif;
+  font-family: 'Yeseva One', 'Spectral', serif;
   font-size: 0.82rem;
   color: var(--ink-muted);
 }
