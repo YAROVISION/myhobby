@@ -375,7 +375,11 @@ function buildPostPage(post, prevPost, nextPost) {
 }
 
 function buildProjectsPage(posts, state) {
-  const projects = Object.entries(state.projects || {});
+  const projects = Object.entries(state.projects || {}).sort((a, b) => {
+    const dateA = a[1].lastScannedDate || '9999-99-99';
+    const dateB = b[1].lastScannedDate || '9999-99-99';
+    return dateA.localeCompare(dateB);
+  });
   const cards = projects
     .map(([folder, info]) => {
       const related = posts.filter((p) => p.projects.includes(info.slug));
@@ -402,7 +406,7 @@ function buildProjectsPage(posts, state) {
       <div class="cartouche-title">
         <h1>Карта Володінь · Проєкти</h1>
       </div>
-      <p class="temple-subtitle">Усі папки-проєкти з твого Робочого столу, які відстежує команда <code>/dev-digest</code>.</p>
+      <p class="temple-subtitle">Усі папки-проєкти з твого Робочого столу та всіх репозиторіїв</p>
     </header>
     <main class="atlas-grid">
       ${cards}
