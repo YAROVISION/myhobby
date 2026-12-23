@@ -423,6 +423,9 @@ function main() {
     : { projects: {} };
 
   fs.copyFileSync(path.join(__dirname, 'styles.css'), path.join(OUT_DIR, 'styles.css'));
+  if (fs.existsSync(path.join(__dirname, 'bg-temple.jpg'))) {
+    fs.copyFileSync(path.join(__dirname, 'bg-temple.jpg'), path.join(OUT_DIR, 'bg-temple.jpg'));
+  }
   fs.writeFileSync(path.join(OUT_DIR, '.nojekyll'), '');
 
   const stateCount = Object.keys(state.projects || {}).length;
